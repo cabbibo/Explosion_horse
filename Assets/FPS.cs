@@ -111,7 +111,6 @@ public class FPS: MonoBehaviour
 
     private void DoRocket()
     {
-        print("Rocket!");
         if (!Input.GetKey(jumpKey))
             return;
         
@@ -124,8 +123,6 @@ public class FPS: MonoBehaviour
         if (!Input.GetKey(diveKey))
             return;
         
-        
-        print("Dive!");
         rb.AddForce(-transform.up * diveForce * 5, ForceMode.Acceleration);
     }
     
